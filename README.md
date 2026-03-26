@@ -27,3 +27,12 @@ To develop structured, rule-based trading systems that prioritize consistency, c
 
 Rudraveer Rajpurohit  
 Finance Student | Trader | Business Enthusiast
+
+## Code
+
+The initial EMA-based trading strategy is available in `ema_strategy.py`.
+
+This includes:
+- EMA(10) trend logic
+- RSI confirmation
+- Risk-managed TP/SL system
